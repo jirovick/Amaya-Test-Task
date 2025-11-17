@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Kids Apps Subscription</title>
+    <style>
+        body {
+
+            width: 393px;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif, SF pro rounded;
+            background: linear-gradient(135deg, #a855f7 0%, #f02e8f 100%);
+            color: white;
+            overflow: hidden;
+            position: relative;
+            background-image: url(images/background.png);
+        }
+
+        .container {
+
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 0px 16px;
+
+        }
+
+        .close-btn {
+
+            position: absolute;
+            top: 14px;
+            right: 20px;
+            font-size: 28px;
+            color: white;
+            cursor: pointer;
+
+        }
+
+        .headerImg{
+
+            display: flex;
+            justify-content: center;
+        }
+
+        header {
+            
+            margin: 16px;
+        }
+
+        .benefits{
+
+            margin-top: 16px;
+        }
+
+        .benefits ul {
+            
+            list-style: none;
+            font-size: 18px;
+            line-height: 1.6;
+            color: #616161;
+            padding-inline-start: 0px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+
+        }
+
+        .benefits li {
+
+            font-style: normal;
+            font-weight: 600;
+            font-size: 16px;
+            line-height: 16px;
+            text-align: center;
+            letter-spacing: 0.38px;
+            color: #616161;
+
+        }
+
+        .stars{
+
+            position: absolute;
+            top: 283px;
+            left: 42px;
+
+        }
+
+        /* .offline {
+
+            margin-top: 20px;
+            font-size: 17px;
+            opacity: 0.9;
+        } */
+
+    
+        .plans {
+
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            margin-top: 30px;
+            align-items: center;
+
+        }
+
+        .plan {
+
+            border-radius: 20px;
+            padding: 16px;
+            text-align: center;
+            position: relative;
+            background: linear-gradient(90deg, #7789FF 0%, #FF6CF0 100%);
+            width: 90%;
+
+        }
+
+        .plan h3 {
+
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            margin-top: 0px;
+            font-style: italic;
+            color: #FFFFFF;
+
+        }
+
+        .price {
+
+            font-style: normal;
+            font-weight: 700;
+            font-size: 16px;
+            line-height: 25px;
+            text-align: center;
+            letter-spacing: 0.38px;
+            color: #EEEEEE;
+
+        }
+
+        .price small {
+
+            font-size: 16px;
+            font-weight: normal;
+            opacity: 0.9;
+
+        }
+
+        .old-price {
+            
+            text-decoration: line-through;
+            opacity: 0.7;
+            font-size: 12px;
+            margin-left: 8px;
+
+        }
+
+        .discount {
+
+            position: absolute;
+            top: -10px;
+            right: -16px;
+            background: #FF4646;
+            color: white;
+            font-size: 14px;
+            font-weight: bold;
+            padding: 4px 16px;
+            border-radius: 20px;
+
+        }
+
+        .star{
+
+            position: absolute;
+            left: -15px;
+             
+        }
+
+        .renew-info {
+
+            font-size: 14px;
+            opacity: 0.8;
+            margin-top: 8px;
+            color: #565656;
+            text-align: center;
+
+        }
+
+        .cta-button {
+
+            margin-top: 64px;
+            margin-bottom: 8px;
+            background: #FF6CF0;
+            color: white;
+            border: none;
+            border-radius: 50px;
+            padding: 18px;
+            font-size: 24px;
+            font-weight: 700;
+            width: 100%;
+            box-shadow: 0 10px 20px rgba(255, 45, 146, 0.4);
+
+        }
+
+        .footer {
+
+            display: flex;
+            justify-content: center;
+            
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="close-btn">×</div>
+
+        <div class="header">
+            <div class="headerImg">
+                <img src="images\Title.png"/>
+            </div>   
+        </div>
+       
+    
+        <div class="benefits">
+            <ul>
+                <li>A subscription provides access to a wide range of apps.</li>
+                <li>Millions of parents and children already use our games.</li>
+                <li>Can be played offline.</li>
+            </ul>
+            <img class="stars" src="images/starts.png" />
+        </div>
+
+        <div class="plans">
+            <div class="plan monthly">
+                <h3>Monthly</h3>
+                <div class="price">$9.99 <small>/ month</small></div>
+            </div>
+
+            <div class="plan">
+                <div class="discount">50% off</div>
+                <h3>Lifetime</h3>
+                <div class="price">$29.99 <small>/ first year</small>
+                    <span class="old-price">$59.99 / first year</span>
+                </div>
+                <img class="star" src="images/star.png"/>
+            </div>
+        </div>
+
+        <div class="renew-info">Renews for $59.99 per year</div>
+
+        <button class="cta-button">Get unlimited access</button>
+
+        <div class="footer">
+            <img class="footerImg" src="images/Footer.png"/>
+        </div>
+        
+    </div>
+</body>
+</html>
